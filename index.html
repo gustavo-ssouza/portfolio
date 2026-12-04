@@ -36,6 +36,8 @@
     .split { display:grid; grid-template-columns:1fr 1.5fr; gap:1.5rem; }
     .grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:1rem; margin-top:1.75rem; }
     article { border:1px solid var(--rule); border-radius:1rem; background:var(--panel); padding:1.5rem; display:grid; gap:.75rem; align-content:start; }
+    .timeline { display:grid; gap:1.4rem; }
+    .timeline article { background:transparent; border:0; border-radius:0; border-left:2px solid var(--rule); padding:.25rem 0 .25rem 1rem; gap:.35rem; }
     .projects-link { display:inline-block; margin-top:1.5rem; }
     footer { border-top:1px solid var(--rule); color:var(--muted); }
     @media (max-width:46rem) { .split,.grid { grid-template-columns:1fr; } }
@@ -47,7 +49,9 @@
       <a class="brand" href="#inicio">Gustavo Souza</a>
       <nav aria-label="Navegação principal" data-label-en="Main navigation">
         <a href="#sobre" data-en="About">Sobre</a>
+        <a href="#experiencia" data-en="Experience">Experiência</a>
         <a href="#projetos" data-en="Projects">Projetos</a>
+        <a href="#certificacoes" data-en="Credentials">Credenciais</a>
         <a href="#contato" data-en="Contact">Contato</a>
       </nav>
       <div class="languages" role="group" aria-label="Idioma" data-label-en="Language">
@@ -59,12 +63,34 @@
   <main>
     <section class="hero" id="inicio" aria-labelledby="nome">
       <div class="wrap">
-        <p class="tag" data-en="Software Engineer · Backend &amp; Android">Engenheiro de software · Backend e Android</p>
+        <p class="tag" data-en="Software Engineer &amp; Technical Lead">Engenheiro de software e líder técnico</p>
         <h1 id="nome">Gustavo Souza</h1>
-        <p class="intro" data-en="I build scalable, secure, and highly available software for financial services.">Desenvolvo sistemas escaláveis, seguros e de alta disponibilidade para o setor financeiro.</p>
+        <p class="intro" data-en="I lead software teams and build backend, Android, and AWS solutions for digital banking.">Lidero equipes de software e desenvolvo soluções de backend, Android e AWS para o setor bancário.</p>
         <div class="actions">
           <a class="action primary" href="#projetos" data-en="Explore projects">Ver projetos</a>
           <a class="action" href="https://br.linkedin.com/in/gussouza/en">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+    <section id="experiencia" aria-labelledby="experiencia-titulo">
+      <div class="wrap split">
+        <h2 id="experiencia-titulo" data-en="Experience">Experiência</h2>
+        <div class="timeline">
+          <article>
+            <p class="tag">2022–</p>
+            <h3>Itaú Unibanco</h3>
+            <p data-en="Technical leadership and software engineering for digital credit card acquisition, using Kotlin, Spring Boot, Kafka, and AWS.">Liderança técnica e engenharia de software para aquisição digital de cartões, com Kotlin, Spring Boot, Kafka e AWS.</p>
+          </article>
+          <article>
+            <p class="tag">2021–2022</p>
+            <h3>Fóton</h3>
+            <p data-en="Built Android features for CAIXA TEM and CAIXA MAIS, including Pix payments and account services.">Desenvolvimento de funcionalidades Android para CAIXA TEM e CAIXA MAIS, incluindo pagamentos via Pix e serviços de conta.</p>
+          </article>
+          <article>
+            <p class="tag">2020–2021</p>
+            <h3>Luizalabs / Magazine Luiza</h3>
+            <p data-en="Developed ASP.NET Core microservices for marketplace freight collection and maintained last-mile logistics systems.">Desenvolvimento de microsserviços em ASP.NET Core para coleta de cargas do marketplace e manutenção de sistemas de logística de última milha.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -97,6 +123,26 @@
         <a class="projects-link" href="https://gussouzauni.github.io/portfolio/" data-en="See the full project archive">Ver o acervo completo de projetos</a>
       </div>
     </section>
+    <section id="certificacoes" aria-labelledby="certificacoes-titulo">
+      <div class="wrap">
+        <h2 id="certificacoes-titulo" data-en="Education and credentials">Formação e credenciais</h2>
+        <div class="grid">
+          <article>
+            <p class="tag" data-en="Certification · AWS">Certificação · AWS</p>
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p data-en="Issued in February 2025. Valid through February 2028.">Emitida em fevereiro de 2025. Válida até fevereiro de 2028.</p>
+          </article>
+          <article>
+            <p class="tag">PUC Minas · 2023</p>
+            <h3 data-en="Postgraduate specialization in Project Management">Pós-graduação em Gerenciamento de Projetos</h3>
+          </article>
+          <article>
+            <p class="tag">UniRedentor · 2021</p>
+            <h3 data-en="Bachelor’s degree in Information Systems">Bacharelado em Sistemas de Informação</h3>
+          </article>
+        </div>
+      </div>
+    </section>
     <section id="contato" aria-labelledby="contato-titulo">
       <div class="wrap split">
         <h2 id="contato-titulo" data-en="Get in touch">Vamos conversar?</h2>
@@ -104,7 +150,7 @@
           <p data-en="Reach me on LinkedIn or explore my code on GitHub.">Fale comigo pelo LinkedIn ou veja meu código no GitHub.</p>
           <div class="actions">
             <a class="action primary" href="https://br.linkedin.com/in/gussouza/en">LinkedIn</a>
-            <a class="action" href="https://github.com/gussouzauni">GitHub</a>
+            <a class="action" href="https://github.com/gustavo-ssouza">GitHub</a>
           </div>
         </div>
       </div>
