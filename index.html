@@ -43,13 +43,7 @@
     .project-card:has(a) { transition:border-color .18s; }
     .project-card:has(a):hover, .project-card:focus-within { border-color:var(--accent); }
     .project-card h3 a::after { position:absolute; inset:0; content:""; border-radius:1rem; }
-    .certificate-gallery { align-items:start; }
-    .certificate-card { padding:0; gap:0; }
-    .certificate-link { display:block; position:relative; }
-    .certificate-link:focus-visible { outline-offset:-4px; }
-    .certificate-image { display:block; width:100%; height:auto; border-radius:1rem 1rem 0 0; }
-    .certificate-link span { position:absolute; right:.65rem; bottom:.65rem; padding:.2rem .65rem; background:var(--bg); border-radius:1rem; font-size:.875rem; }
-    .certificate-details { display:grid; gap:.4rem; padding:1rem; }
+    .certificate-link { color:var(--accent); justify-self:start; }
     .section-subtitle { margin-top:2.5rem; }
     footer { border-top:1px solid var(--rule); color:var(--muted); }
     @media (max-width:46rem) { .split,.grid { grid-template-columns:1fr; } }
@@ -153,39 +147,30 @@
     <section id="certificacoes" aria-labelledby="certificacoes-titulo">
       <div class="wrap">
         <h2 id="certificacoes-titulo" data-en="Education and credentials">Formação e credenciais</h2>
-        <div class="grid certificate-gallery">
-          <article class="certificate-card">
+        <div class="grid">
+          <article>
+            <p class="tag" data-en="Certification · AWS">Certificação · AWS</p>
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p data-en="Issued in February 2025. Valid through February 2028.">Emitida em fevereiro de 2025. Válida até fevereiro de 2028.</p>
             <a class="certificate-link" href="certificate-aws.jpg" target="_blank" rel="noopener" aria-label="Abrir imagem do certificado AWS" data-label-en="Open AWS certificate image">
-              <img class="certificate-image" src="certificate-aws.jpg" alt="" loading="lazy" width="1426" height="1102">
               <span data-en="View certificate">Ver certificado</span>
             </a>
-            <div class="certificate-details">
-              <p class="tag" data-en="Certification · AWS">Certificação · AWS</p>
-              <h3>AWS Certified Cloud Practitioner</h3>
-              <p data-en="Issued in February 2025. Valid through February 2028.">Emitida em fevereiro de 2025. Válida até fevereiro de 2028.</p>
-            </div>
           </article>
-          <article class="certificate-card">
+          <article>
+            <p class="tag">UniRedentor · 2022</p>
+            <h3 data-en="Speaker at the 15th Scientific Initiation Congress">Palestrante no 15º Congresso de Iniciação Científica</h3>
+            <p data-en="Talk on working in IT in the public banking sector.">Palestra sobre a atuação em TI no setor bancário público.</p>
             <a class="certificate-link" href="certificate-uniredentor.jpg" target="_blank" rel="noopener" aria-label="Abrir imagem do certificado da UniRedentor" data-label-en="Open UniRedentor certificate image">
-              <img class="certificate-image" src="certificate-uniredentor.jpg" alt="" loading="lazy" width="1516" height="1072">
               <span data-en="View certificate">Ver certificado</span>
             </a>
-            <div class="certificate-details">
-              <p class="tag">UniRedentor · 2022</p>
-              <h3 data-en="Speaker at the 15th Scientific Initiation Congress">Palestrante no 15º Congresso de Iniciação Científica</h3>
-              <p data-en="Talk on working in IT in the public banking sector.">Palestra sobre a atuação em TI no setor bancário público.</p>
-            </div>
           </article>
-          <article class="certificate-card">
+          <article>
+            <p class="tag">Hacking.Rio · 2019</p>
+            <h3 data-en="Digital Platform Cooperatives">Cooperativismo de Plataformas Digitais</h3>
+            <p data-en="Participation in the 48-hour hackathon where the team built Cooper.">Participação no hackathon de 48 horas em que a equipe desenvolveu o Cooper.</p>
             <a class="certificate-link" href="certificate-hacking-rio.jpg" target="_blank" rel="noopener" aria-label="Abrir imagem do certificado do Hacking.Rio" data-label-en="Open Hacking.Rio certificate image">
-              <img class="certificate-image" src="certificate-hacking-rio.jpg" alt="" loading="lazy" width="1516" height="1072">
               <span data-en="View certificate">Ver certificado</span>
             </a>
-            <div class="certificate-details">
-              <p class="tag">Hacking.Rio · 2019</p>
-              <h3 data-en="Digital Platform Cooperatives">Cooperativismo de Plataformas Digitais</h3>
-              <p data-en="Participation in the 48-hour hackathon where the team built Cooper.">Participação no hackathon de 48 horas em que a equipe desenvolveu o Cooper.</p>
-            </div>
           </article>
         </div>
         <h3 class="section-subtitle" data-en="Education">Formação acadêmica</h3>
