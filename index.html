@@ -43,6 +43,9 @@
     .project-card:has(a) { transition:border-color .18s; }
     .project-card:has(a):hover, .project-card:focus-within { border-color:var(--accent); }
     .project-card h3 a::after { position:absolute; inset:0; content:""; border-radius:1rem; }
+    .certificate-image { display:block; width:100%; aspect-ratio:4/3; object-fit:contain; background:var(--bg); border-radius:.5rem; }
+    .certificate-link { display:grid; gap:.5rem; }
+    .section-subtitle { margin-top:2.5rem; }
     footer { border-top:1px solid var(--rule); color:var(--muted); }
     @media (max-width:46rem) { .split,.grid { grid-template-columns:1fr; } }
   </style>
@@ -109,7 +112,7 @@
         <h2 id="projetos-titulo" data-en="Selected projects">Projetos selecionados</h2>
         <div class="grid">
           <article class="project-card">
-            <p class="tag">Android · Java · Firebase</p>
+            <p class="tag">2020 · Android · Java · Firebase</p>
             <h3><a href="https://github.com/gussouzauni/TaChegando">TaChegando</a></h3>
             <p data-en="A native Android app that lets riders see where their bus is in real time.">Aplicativo Android nativo que mostra aos passageiros a localização do ônibus em tempo real.</p>
           </article>
@@ -119,22 +122,22 @@
             <p data-en="An academic project that uses game mechanics to teach children how to code, accompanied by a research paper.">Projeto acadêmico que usa mecânicas de jogos para ensinar programação a crianças, acompanhado de um artigo científico.</p>
           </article>
           <article>
-            <p class="tag">Hacking Rio 2019</p>
+            <p class="tag">2019 · Hacking.Rio</p>
             <h3>Cooper</h3>
             <p data-en="An app built with a hackathon team to help people discover, join, or start a cooperative.">Aplicativo criado em equipe durante o hackathon para ajudar pessoas a encontrar, integrar ou criar uma cooperativa.</p>
           </article>
           <article class="project-card">
-            <p class="tag">Flutter · VTEX</p>
+            <p class="tag">2020 · Flutter · VTEX</p>
             <h3><a href="https://github.com/gussouzauni/vera-chatbot">Vera Chatbot</a></h3>
             <p data-en="A chatbot built during Mega Hack to answer small retailers’ questions about e-commerce.">Chatbot criado durante o Mega Hack para responder a dúvidas de pequenos varejistas sobre comércio eletrônico.</p>
           </article>
           <article class="project-card">
-            <p class="tag">Android</p>
+            <p class="tag">2019 · Android</p>
             <h3><a href="https://github.com/gussouzauni/classifica-me-app">Classifica.me</a></h3>
             <p data-en="An Android app for rating local businesses based on product quality, customer service, and payment options.">Aplicativo Android para avaliar empresas locais pela qualidade dos produtos, atendimento e opções de pagamento.</p>
           </article>
           <article class="project-card">
-            <p class="tag">Flutter</p>
+            <p class="tag">2020 · Flutter</p>
             <h3><a href="https://github.com/gussouzauni/covid19">Covid-19 Brasil</a></h3>
             <p data-en="An app that tracked the spread of COVID-19 across Brazilian states.">Aplicativo que acompanhava a evolução da COVID-19 nos estados brasileiros.</p>
           </article>
@@ -150,14 +153,39 @@
             <p class="tag" data-en="Certification · AWS">Certificação · AWS</p>
             <h3>AWS Certified Cloud Practitioner</h3>
             <p data-en="Issued in February 2025. Valid through February 2028.">Emitida em fevereiro de 2025. Válida até fevereiro de 2028.</p>
+            <a class="certificate-link" href="certificate-aws.jpg" target="_blank" rel="noopener" aria-label="Abrir imagem do certificado AWS" data-label-en="Open AWS certificate image">
+              <img class="certificate-image" src="certificate-aws.jpg" alt="" loading="lazy" width="1426" height="1102">
+              <span data-en="View certificate">Ver certificado</span>
+            </a>
           </article>
           <article>
+            <p class="tag">UniRedentor · 2022</p>
+            <h3 data-en="Speaker at the 15th Scientific Initiation Congress">Palestrante no 15º Congresso de Iniciação Científica</h3>
+            <p data-en="Talk on working in IT in the public banking sector.">Palestra sobre a atuação em TI no setor bancário público.</p>
+            <a class="certificate-link" href="certificate-uniredentor.jpg" target="_blank" rel="noopener" aria-label="Abrir imagem do certificado da UniRedentor" data-label-en="Open UniRedentor certificate image">
+              <img class="certificate-image" src="certificate-uniredentor.jpg" alt="" loading="lazy" width="1516" height="1072">
+              <span data-en="View certificate">Ver certificado</span>
+            </a>
+          </article>
+          <article>
+            <p class="tag">Hacking.Rio · 2019</p>
+            <h3 data-en="Digital Platform Cooperatives">Cooperativismo de Plataformas Digitais</h3>
+            <p data-en="Participation in the 48-hour hackathon where the team built Cooper.">Participação no hackathon de 48 horas em que a equipe desenvolveu o Cooper.</p>
+            <a class="certificate-link" href="certificate-hacking-rio.jpg" target="_blank" rel="noopener" aria-label="Abrir imagem do certificado do Hacking.Rio" data-label-en="Open Hacking.Rio certificate image">
+              <img class="certificate-image" src="certificate-hacking-rio.jpg" alt="" loading="lazy" width="1516" height="1072">
+              <span data-en="View certificate">Ver certificado</span>
+            </a>
+          </article>
+        </div>
+        <h3 class="section-subtitle" data-en="Education">Formação acadêmica</h3>
+        <div class="grid">
+          <article>
             <p class="tag">PUC Minas · 2023</p>
-            <h3 data-en="Postgraduate specialization in Project Management">Pós-graduação em Gerenciamento de Projetos</h3>
+            <h4 data-en="Postgraduate specialization in Project Management">Pós-graduação em Gerenciamento de Projetos</h4>
           </article>
           <article>
             <p class="tag">UniRedentor · 2021</p>
-            <h3 data-en="Bachelor’s degree in Information Systems">Bacharelado em Sistemas de Informação</h3>
+            <h4 data-en="Bachelor’s degree in Information Systems">Bacharelado em Sistemas de Informação</h4>
           </article>
         </div>
       </div>
